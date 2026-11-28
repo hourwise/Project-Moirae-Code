@@ -17,7 +17,7 @@ project:
   name: Moirae Code
   category: open-source
   statusLabel: Early construction / inspection-only
-  summary: "A coding environment in progress, for developers who want to use almost any coding model without giving up control over what it remembers, what it can reach and what it is allowed to do. So far it inspects its own setup and records what a model wants to run; it does not run it yet."
+  summary: "A coding environment in progress: almost any coding model, with control over what the agent remembers, reaches and may do. It inspects its own setup and logs what a model wants to run; running comes later."
   parentProject: null
   relatedProjects:
     - fates
